@@ -1,0 +1,47 @@
+[
+  {
+    "region": "Hyderabad",
+    "month": "2026-09",
+    "cases": 205,
+    "low": 188,
+    "high": 223,
+    "risk": "MODERATE",
+    "drivers": "lag12 +135, lag2 -9, month_sin +9"
+  },
+  {
+    "region": "Khammam",
+    "month": "2026-09",
+    "cases": 85,
+    "low": 67,
+    "high": 102,
+    "risk": "HIGH",
+    "drivers": "lag12 -27, month_sin +26, lag3 +6"
+  },
+  {
+    "region": "Medchal-Malkajgiri",
+    "month": "2026-09",
+    "cases": 271,
+    "low": 253,
+    "high": 288,
+    "risk": "CRITICAL",
+    "drivers": "lag12 +161, lag3 +28, month_sin +10"
+  },
+  {
+    "region": "Nizamabad",
+    "month": "2026-09",
+    "cases": 84,
+    "low": 66,
+    "high": 102,
+    "risk": "CRITICAL",
+    "drivers": "lag12 -27, month_sin +26, lag3 +5"
+  },
+  {
+    "region": "Ranga Reddy",
+    "month": "2026-09",
+    "cases": 215,
+    "low": 198,
+    "high": 233,
+    "risk": "HIGH",
+    "drivers": "lag12 +143, month_sin +8, lag3 -7"
+  }
+]
