@@ -1,0 +1,161 @@
+date,region,cases,deaths
+2024-01-01,Hyderabad,38,0
+2024-01-01,Khammam,10,0
+2024-01-01,Medchal-Malkajgiri,24,0
+2024-01-01,Nizamabad,16,0
+2024-01-01,Ranga Reddy,22,0
+2024-02-01,Hyderabad,34,0
+2024-02-01,Khammam,5,0
+2024-02-01,Medchal-Malkajgiri,48,0
+2024-02-01,Nizamabad,12,0
+2024-02-01,Ranga Reddy,29,0
+2024-03-01,Hyderabad,25,0
+2024-03-01,Khammam,11,0
+2024-03-01,Medchal-Malkajgiri,27,0
+2024-03-01,Nizamabad,5,0
+2024-03-01,Ranga Reddy,31,0
+2024-04-01,Hyderabad,30,0
+2024-04-01,Khammam,5,0
+2024-04-01,Medchal-Malkajgiri,14,0
+2024-04-01,Nizamabad,6,0
+2024-04-01,Ranga Reddy,26,0
+2024-05-01,Hyderabad,29,0
+2024-05-01,Khammam,6,0
+2024-05-01,Medchal-Malkajgiri,47,0
+2024-05-01,Nizamabad,14,0
+2024-05-01,Ranga Reddy,44,0
+2024-06-01,Hyderabad,13,0
+2024-06-01,Khammam,16,0
+2024-06-01,Medchal-Malkajgiri,16,0
+2024-06-01,Nizamabad,9,0
+2024-06-01,Ranga Reddy,29,0
+2024-07-01,Hyderabad,187,0
+2024-07-01,Khammam,97,0
+2024-07-01,Medchal-Malkajgiri,332,0
+2024-07-01,Nizamabad,62,0
+2024-07-01,Ranga Reddy,171,1
+2024-08-01,Hyderabad,356,0
+2024-08-01,Khammam,88,0
+2024-08-01,Medchal-Malkajgiri,224,0
+2024-08-01,Nizamabad,60,0
+2024-08-01,Ranga Reddy,260,0
+2024-09-01,Hyderabad,247,0
+2024-09-01,Khammam,119,0
+2024-09-01,Medchal-Malkajgiri,212,0
+2024-09-01,Nizamabad,57,0
+2024-09-01,Ranga Reddy,125,0
+2024-10-01,Hyderabad,211,0
+2024-10-01,Khammam,33,0
+2024-10-01,Medchal-Malkajgiri,254,1
+2024-10-01,Nizamabad,71,0
+2024-10-01,Ranga Reddy,134,0
+2024-11-01,Hyderabad,240,2
+2024-11-01,Khammam,42,0
+2024-11-01,Medchal-Malkajgiri,237,0
+2024-11-01,Nizamabad,49,0
+2024-11-01,Ranga Reddy,165,0
+2024-12-01,Hyderabad,32,0
+2024-12-01,Khammam,5,0
+2024-12-01,Medchal-Malkajgiri,17,0
+2024-12-01,Nizamabad,17,0
+2024-12-01,Ranga Reddy,32,0
+2025-01-01,Hyderabad,19,0
+2025-01-01,Khammam,10,0
+2025-01-01,Medchal-Malkajgiri,29,0
+2025-01-01,Nizamabad,13,0
+2025-01-01,Ranga Reddy,32,0
+2025-02-01,Hyderabad,24,0
+2025-02-01,Khammam,5,0
+2025-02-01,Medchal-Malkajgiri,41,0
+2025-02-01,Nizamabad,10,0
+2025-02-01,Ranga Reddy,33,0
+2025-03-01,Hyderabad,34,0
+2025-03-01,Khammam,8,0
+2025-03-01,Medchal-Malkajgiri,17,0
+2025-03-01,Nizamabad,11,0
+2025-03-01,Ranga Reddy,43,0
+2025-04-01,Hyderabad,35,0
+2025-04-01,Khammam,8,0
+2025-04-01,Medchal-Malkajgiri,14,0
+2025-04-01,Nizamabad,4,0
+2025-04-01,Ranga Reddy,50,0
+2025-05-01,Hyderabad,40,0
+2025-05-01,Khammam,10,0
+2025-05-01,Medchal-Malkajgiri,28,0
+2025-05-01,Nizamabad,16,0
+2025-05-01,Ranga Reddy,45,0
+2025-06-01,Hyderabad,19,0
+2025-06-01,Khammam,12,0
+2025-06-01,Medchal-Malkajgiri,37,0
+2025-06-01,Nizamabad,17,0
+2025-06-01,Ranga Reddy,26,0
+2025-07-01,Hyderabad,177,0
+2025-07-01,Khammam,74,0
+2025-07-01,Medchal-Malkajgiri,357,1
+2025-07-01,Nizamabad,80,0
+2025-07-01,Ranga Reddy,266,0
+2025-08-01,Hyderabad,384,0
+2025-08-01,Khammam,64,0
+2025-08-01,Medchal-Malkajgiri,207,0
+2025-08-01,Nizamabad,91,0
+2025-08-01,Ranga Reddy,214,1
+2025-09-01,Hyderabad,276,0
+2025-09-01,Khammam,96,0
+2025-09-01,Medchal-Malkajgiri,165,0
+2025-09-01,Nizamabad,97,0
+2025-09-01,Ranga Reddy,170,0
+2025-10-01,Hyderabad,233,1
+2025-10-01,Khammam,56,0
+2025-10-01,Medchal-Malkajgiri,176,0
+2025-10-01,Nizamabad,61,0
+2025-10-01,Ranga Reddy,348,0
+2025-11-01,Hyderabad,256,0
+2025-11-01,Khammam,64,0
+2025-11-01,Medchal-Malkajgiri,185,0
+2025-11-01,Nizamabad,36,0
+2025-11-01,Ranga Reddy,194,0
+2025-12-01,Hyderabad,22,0
+2025-12-01,Khammam,8,0
+2025-12-01,Medchal-Malkajgiri,27,0
+2025-12-01,Nizamabad,6,0
+2025-12-01,Ranga Reddy,47,0
+2026-01-01,Hyderabad,47,0
+2026-01-01,Khammam,6,0
+2026-01-01,Medchal-Malkajgiri,17,0
+2026-01-01,Nizamabad,10,0
+2026-01-01,Ranga Reddy,46,0
+2026-02-01,Hyderabad,38,0
+2026-02-01,Khammam,13,0
+2026-02-01,Medchal-Malkajgiri,35,0
+2026-02-01,Nizamabad,12,0
+2026-02-01,Ranga Reddy,17,0
+2026-03-01,Hyderabad,23,0
+2026-03-01,Khammam,12,0
+2026-03-01,Medchal-Malkajgiri,35,0
+2026-03-01,Nizamabad,9,0
+2026-03-01,Ranga Reddy,27,0
+2026-04-01,Hyderabad,34,0
+2026-04-01,Khammam,5,0
+2026-04-01,Medchal-Malkajgiri,15,0
+2026-04-01,Nizamabad,7,0
+2026-04-01,Ranga Reddy,22,0
+2026-05-01,Hyderabad,49,0
+2026-05-01,Khammam,9,0
+2026-05-01,Medchal-Malkajgiri,17,0
+2026-05-01,Nizamabad,5,0
+2026-05-01,Ranga Reddy,39,0
+2026-06-01,Hyderabad,26,0
+2026-06-01,Khammam,14,0
+2026-06-01,Medchal-Malkajgiri,14,0
+2026-06-01,Nizamabad,11,0
+2026-06-01,Ranga Reddy,48,0
+2026-07-01,Hyderabad,240,2
+2026-07-01,Khammam,89,0
+2026-07-01,Medchal-Malkajgiri,214,0
+2026-07-01,Nizamabad,49,0
+2026-07-01,Ranga Reddy,240,0
+2026-08-01,Hyderabad,132,0
+2026-08-01,Khammam,71,0
+2026-08-01,Medchal-Malkajgiri,320,0
+2026-08-01,Nizamabad,60,0
+2026-08-01,Ranga Reddy,239,0

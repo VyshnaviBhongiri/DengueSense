@@ -1,0 +1,6 @@
+# DengueSense Spark Structured Streaming job
+# Requires Apache Spark 3.5.x with Kafka connector
+
+pyspark==3.5.1
+psycopg2-binary==2.9.9
+python-dotenv==1.0.0

@@ -1,0 +1,17 @@
+com\denguesense\dto\EventResponse.class
+com\denguesense\dto\MetricsResponse.class
+com\denguesense\model\DengueEventEntity.class
+com\denguesense\model\RegionalDailyAggregateEntity.class
+com\denguesense\repository\RegionalDailyAggregateRepository.class
+com\denguesense\repository\DengueEventRepository.class
+com\denguesense\dto\PageResponse.class
+com\denguesense\exception\GlobalExceptionHandler.class
+com\denguesense\config\SecurityConfig.class
+com\denguesense\dto\StatusResponse.class
+com\denguesense\service\SurveillanceService.class
+com\denguesense\config\WebConfig$1.class
+com\denguesense\config\WebConfig.class
+com\denguesense\controller\SurveillanceController.class
+com\denguesense\dto\AggregateResponse.class
+com\denguesense\DengueSenseApplication.class
+com\denguesense\config\OpenApiConfig.class
